@@ -6,7 +6,7 @@ Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the
 
 **Status — testing build Z07.** Expect bugs and unfinished features. This repository contains project information and testing instructions. No public download has been posted yet.
 
-[Testing guide](TESTING.md) · [What’s changed](CHANGELOG.md) · [Report a bug](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose) · [Releases](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases)
+[Testing guide](TESTING.md) · [Arcade restorations and course progress](CHANGELOG.md) · [Report a bug](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose) · [Releases](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases)
 
 ## What’s in Deluxe
 
@@ -14,6 +14,12 @@ Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the
 - **Weather and lighting.** Day Cycle and fixed skies, night driving, storms and optional vehicle headlights.
 - **Display choices.** Standard, widescreen and ultrawide views, letterboxing and split-screen play. Available resolutions depend on installed memory.
 - **Race options.** Restart Race and Arcade, N64 or Mixed attract modes on both 4 MB and 8 MB systems.
+
+## Help test Deluxe
+
+We’ve given San Francisco its first major optimization pass. Redwood Forest and Death Valley are in progress, and the other 11 courses still need individual work. [See what’s back from the arcade, where to find the beach walker and what’s left to tune.](CHANGELOG.md)
+
+**Caught a freeze on Analogue 3D?** Please keep the original Memory. Emulator save states are helpful too. [Tell us you have one](TESTING.md#reporting-a-problem) so we can arrange a private upload. A separate screenshot or clip is welcome in the issue.
 
 ## Building your own copy
 
