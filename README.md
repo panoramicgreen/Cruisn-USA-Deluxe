@@ -4,7 +4,9 @@
 
 Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the Nintendo 64. It brings arcade details back to the road and adds new ways to play, from a wider view of the Golden Gate Bridge to a nighttime drive through Redwood Forest.
 
-**Status — testing build Z07.** Expect bugs and unfinished features. This repository contains project information and testing instructions. No public download has been posted yet.
+**[Download the Z10 patcher for Windows x64](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases/download/v0.9.0-preview-z10/Cruisn-USA-Deluxe-Patcher-v0.9.0-Public-Preview-Z10.zip)** · [Release notes and known issues](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases/tag/v0.9.0-preview-z10)
+
+Z10 is a testing build. Expect bugs and unfinished features. The offline patcher requires your own US Nintendo 64 revision 1.2 dump and arcade 4.5 ZIP.
 
 [Testing guide](TESTING.md) · [Arcade restorations and course progress](CHANGELOG.md) · [Report a bug](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose) · [Releases](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases)
 
@@ -35,7 +37,7 @@ The offline Windows x64 patcher needs two files that you have lawfully obtained 
 
 PAL and other revisions are unsupported in this preview. You don’t need an earlier Deluxe build or a separate Python installation.
 
-If you have a test package, extract the entire ZIP into a fresh local folder. Run **Start Deluxe Patcher.cmd**, use **Browse…** for both inputs and read the three acknowledgments. If you agree, check each box and select **Create ROM…**. Choose a new `.z64` filename in a separate writable folder.
+Extract the full Z10 patcher ZIP into a fresh local folder. Run **Start Deluxe Patcher.cmd**, use **Browse…** for both inputs and read the three acknowledgments. If you agree, check each box and select **Create ROM…**. Choose a new `.z64` filename in a separate writable folder.
 
 Leave the console open until the patcher confirms success. Allow 15 minutes or longer. The patcher verifies the finished 64 MiB file locally.
 
