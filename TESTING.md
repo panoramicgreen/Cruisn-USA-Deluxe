@@ -44,6 +44,12 @@ A Gallery screenshot is useful for showing the picture. Keep the original Memory
 3. On a second boot, try skipping each screen. Release Start between presses. Confirm the pre-game menu opens normally.
 4. Record the memory, resolution, monitor ratio and letterbox setting before racing.
 
+## Comparing the renderer and FPS limiter
+
+Start with **F3DEX3** and **Original** timing. Repeat the drive with **Unlocked** timing. For a graphics issue, keep the limiter fixed and switch the renderer to **Original**. Record both settings each time. The [renderer and timing notes](CHANGELOG.md#renderer-and-frame-limiter) explain the differences.
+
+Watch the countdown, car movement on turns, rain, collisions and transitions after the finish. A clip showing both the race clock and the FPS counter helps us tell uneven motion from a change in game speed.
+
 ## Drives worth repeating
 
 | Where | What to watch for |

@@ -17,10 +17,20 @@ Start a race, let the attract loop run, or drive all the way to Washington, D.C.
 
 ### Arcade music and higher-quality sound
 
-**Choose your soundtrack.** In **Music Setup**, select **Arcade** for the arcade recordings or **N64** to keep the original Nintendo 64 music. **Music Playlist** in Extras controls which station each course starts on.
+**Choose your soundtrack.** In **Music Setup**, select **Arcade** for the arcade recordings or **N64** to keep the original Nintendo 64 music.
 
 - **Music.** Seven distinct arcade tracks fill eight radio positions. Deluxe also restores the arcade music for the start screen, map, race preparation and initials entry.
 - **Voices and effects.** The patcher converts higher-quality audio directly from your arcade ZIP. The main sound bank includes 14 arcade voice clips and 54 sound effects. Listen for the San Francisco announcement. The attract sequence and White House finale also have their own arcade audio.
+
+**Why does Music Playlist sound the same on most courses?** It only chooses the starting song. The arcade and Nintendo 64 agree on 13 of the 14 courses. **Redwood Forest** is the exception.
+
+| Music Playlist in Extras | First song on Redwood Forest |
+| --- | --- |
+| **Default** | Follows your Music Setup choice |
+| **Arcade** | *Surfari Monster* |
+| **N64** | *Redline Shuffle* |
+
+For example, choose **Arcade** in Music Setup and **N64** for Music Playlist to hear the arcade recording of *Redline Shuffle* at Redwood. You can still change stations during the race.
 
 ### During the drive
 
@@ -40,7 +50,7 @@ Start a race, let the attract loop run, or drive all the way to Washington, D.C.
 
 ### Across the finish line
 
-The arcade trophy presenter returns with her six-frame animation. Finish the tour for the White House rooftop celebration, complete with the presidential seal, title cards, presidential pickup, animated hot tub, water, cast, camera moves, dialogue, sound effects, music and closing wipe. The ending can show the pickup before you unlock it as a playable vehicle.
+The arcade trophy presenter returns with her six-frame animation. Finish the tour for the White House rooftop celebration, complete with the presidential seal, title cards, presidential pickup, animated hot tub, water, cast, camera moves, dialogue, sound effects, music and closing wipe.
 
 ## Beta and cut content
 
@@ -56,11 +66,46 @@ The patcher recovers these elements from the two supported games. You don’t ne
 
 ## New in Deluxe
 
-- **An expanded garage.** Drive traffic vehicles including the Tour Bus, Pickup, G-Truck, Muscle Car, Caravan, Mustang, District Bus and Fire Engine. The ’71 Tailgater and ’92 Road Tripper are custom additions. The playable presidential pickup is an 8 MB reward for upgrading the other vehicles on the same save.
+- **An expanded garage.** Drive traffic vehicles including the Tour Bus, Pickup, G-Truck, Muscle Car, Caravan, Mustang, District Bus and Fire Engine. The ’71 Tailgater and ’92 Road Tripper are custom additions.
 - **A quiet moment at Redwood.** Look for the fisherman and his parked truck on the beach near the finish. This cameo was created for Deluxe.
+- **Bigfoot is in Redwood Forest.** Good luck getting him in the frame. If you do, we’d love to see a screenshot.
 - **Sky and weather on 8 MB.** Choose a fixed sky or Day Cycle. Sunset, Moonlit, Starry Night and storm settings change the feel of the drive. Options include native and 2× sky artwork, rain, lightning in selected storms, vehicle headlights and object lighting. Watch for illuminated streetlights, signs, windows and D.C. landmarks.
 - **Display.** Choose 4:3, 16:9 or 21:9 with a wider view of the road, plus Off, Wide or Cinema letterboxing. Options include horizontal and vertical two-player layouts, HUD placement, texture filtering, scenery fade and draw distance. Standard resolution is available on 4 MB. The Expansion Pak adds Medium and High. Some combinations fall back to a supported layout.
-- **Controls and pacing.** Try the Rumble Pak controls, D-pad steering options, race timer settings, FPS counter, Original or Unlocked frame limiter and the F3DEX3 renderer. Restart Race is available in the pause menu on both 4 MB and 8 MB.
+- **Controls and race options.** Try the Rumble Pak controls, D-pad steering options, race timer settings and FPS counter. Restart Race is available in the pause menu on both 4 MB and 8 MB.
+
+## Renderer and frame limiter
+
+Both 4 MB and 8 MB have two separate settings. **Renderer** controls how the N64 processes the drawing commands. **FPS Limiter** controls when the game can draw another frame. Try **F3DEX3 + Original** first, then switch only the limiter to compare the same drive.
+
+### Extras → A/V Setup → Renderer
+
+| Option | What it does |
+| --- | --- |
+| **F3DEX3** | The default at power-on. It uses a version of Sauraen’s F3DEX3 graphics microcode adapted for Cruis’n USA. We first tested it in San Francisco, then expanded it across the game, including split-screen. It helps the N64 process geometry faster. Heavy traffic, weather and the cost of drawing all the pixels can still limit performance. |
+| **Original** | Uses the older N64 graphics microcode within Deluxe. Try it if you spot a rendering problem. Deluxe remains active, though some course optimizations depend on F3DEX3. Restarting the console restores F3DEX3. |
+
+### Extras → Graphics → FPS Limiter
+
+| Option | What to expect |
+| --- | --- |
+| **Original** | The standard race timing, targeting up to 30 frames per second. This is the starting point for comparisons. |
+| **Unlocked** | An experimental mode that can draw extra frames between driving updates. On NTSC it can approach 60 FPS in lighter scenes while aiming to keep driving, collisions and the clock at their usual speed. Busy sections can still run below 30 FPS. |
+
+The FPS counter is a separate option. A higher number alone won’t tell you whether the motion looks smooth or the race clock is keeping up.
+
+### Why unlocking took more than changing a number
+
+In an early emulator test, simply removing the cap made the race clock advance **10.43 seconds in a six-second tunnel drive**. We separated the driving updates from the extra frames. Repeating that test, Original and Unlocked both clocked **6.00 seconds** and reached the same point in the tunnel.
+
+That left a second problem. On the San Francisco hills the scenery could move while the car held its previous angle. We started drawing in-between positions for the camera and cars. Then we went through the parts of the game that counted frames to measure time. READY and SET went by too quickly and airborne objects kept spinning between driving updates. We gave rain streaks a half step on extra frames to keep their speed consistent. We also worked through the Chicago plane, the Death Valley train and the traffic on the LA Freeway overpass.
+
+The rotating title car was a useful check. In one early emulator comparison it turned through **245 full steps** on Original and **490 half steps** on Unlocked in roughly the same time. That’s the goal for the rest of the game.
+
+### Where Unlocked still needs work
+
+- **Covered so far** — the ride out of the garage, countdown, racing and attract driving, plus the Midway logo, rotating title car and Hot Times scores. Eligible Redwood Forest and Death Valley optimizations now work with either limiter.
+- **Still to expand** — menus, vehicle selection in the garage, pause, post-race screens, the map, ending and credits don’t all have their own Unlocked timing yet. Extending the race timing straight into the win sequence once made **FIRST PLACE** flash twice as fast, so we kept that sequence on its original timing.
+- **Still to optimize** — frame pacing in busy turns, storms, collisions and split-screen, plus camera changes and transitions between screens. The figures above come from development tests in an emulator. We still need reports from real consoles.
 
 ## Course optimization progress
 

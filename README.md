@@ -14,6 +14,7 @@ Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the
 - **Scenery.** Look for restored roadside details and a longer view of the forest on the Redwood approach.
 - **Weather and lighting.** Day Cycle and fixed skies, night driving, storms and optional vehicle headlights.
 - **Display choices.** Standard, widescreen and ultrawide views, letterboxing and split-screen play. Available resolutions depend on installed memory.
+- **Performance.** Choose F3DEX3 or the original renderer. The experimental Unlocked frame limiter allows extra frames during racing and selected screens. [How we kept the race clock in sync and what still needs work.](CHANGELOG.md#renderer-and-frame-limiter)
 - **Race options.** Restart Race and Arcade, N64 or Mixed attract modes on both 4 MB and 8 MB systems.
 
 ## Help test Deluxe
