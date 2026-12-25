@@ -1,10 +1,12 @@
 # Cruis’n USA Deluxe · Preview notes
 
-**v0.9.0 Public Preview · Z07 · In testing**
+**[v0.9.0 Public Preview · Z10](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases/tag/v0.9.0-preview-z10) · In testing**
 
 [Project home](README.md) · [Testing guide](TESTING.md) · [Report a bug](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose)
 
 Start a race, let the attract loop run, or drive all the way to Washington, D.C. Each part of that trip has something from the arcade machine that was missing or changed on Nintendo 64. These notes cover the restorations and additions in the first Deluxe preview. Expect bugs and unfinished features.
+
+**Known issue in Z10.** One vehicle variant can still freeze under heavy load in Washington, D.C. or during a storm in Redwood Forest. If it happens, please include the vehicle, course, sky, Roadkill setting and steps to reproduce it in your [bug report](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose).
 
 ## Back from the arcade
 
@@ -109,7 +111,7 @@ The rotating title car was a useful check. In one early emulator comparison it t
 
 ### Where Unlocked still needs work
 
-- **Known issue with rain.** Rain streaks can look bent with the FPS limiter set to **Unlocked**. If you see it, compare the same storm with **Original** timing. A short clip of each setting on the same stretch of road would help us track it down.
+- **Rain in Z10.** On extra frames, **Unlocked** keeps the last camera movement while the drops continue to fall. If streaks still look bent, please send short clips of the same storm and stretch of road with **Original** and **Unlocked** timing.
 - **Covered so far** — the ride out of the garage, countdown, racing and attract driving, plus the Midway logo, rotating title car and Hot Times scores. Eligible Redwood Forest and Death Valley optimizations now work with either limiter.
 - **Still to expand** — menus, vehicle selection in the garage, pause, post-race screens, the map, ending and credits don’t all have their own Unlocked timing yet. Extending the race timing straight into the win sequence once made **FIRST PLACE** flash twice as fast, so we kept that sequence on its original timing.
 - **Still to optimize** — frame pacing in busy turns, storms, collisions and split-screen, plus camera changes and transitions between screens. The figures above come from development tests in an emulator. We still need reports from real consoles.
