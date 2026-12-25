@@ -11,14 +11,20 @@ Start a race, let the attract loop run, or drive all the way to Washington, D.C.
 ### Before the race
 
 - **Attract mode.** The Midway and Ultra 64 presentation, animated Cruis’n USA logo, driving demos, four-car showcase and Hot Times boards return. Eight demo routes use scripted camera changes and timed audio cues. Hot Times keeps the N64 pan and zoom. Choose Arcade, N64 or Mixed on either memory profile.
-- **Course select.** Arcade course cards, lettering and menu artwork have been adapted to the N64 layout. The Capitol card pairs an illustrated foreground with the arcade sky.
+- **Course select.** Arcade course cards, lettering and menu artwork have been adapted to the N64 layout. **Washington, D.C. is the exception.** We created that course card for Deluxe to match the arcade set, pairing our illustration of the Capitol with a sky from the arcade game.
 - **Transmission select.** Look closely at the manual shifter for the original **XL POWERSHAFT** label.
 - **Starting grid.** The animated flag starter and the arcade **READY, SET, GO** lettering are back.
+
+### Arcade music and higher-quality sound
+
+**Choose your soundtrack.** In **Music Setup**, select **Arcade** for the arcade recordings or **N64** to keep the original Nintendo 64 music. **Music Playlist** in Extras controls which station each course starts on.
+
+- **Music.** Seven distinct arcade tracks fill eight radio positions. Deluxe also restores the arcade music for the start screen, map, race preparation and initials entry.
+- **Voices and effects.** The patcher converts higher-quality audio directly from your arcade ZIP. The main sound bank includes 14 arcade voice clips and 54 sound effects. Listen for the San Francisco announcement. The attract sequence and White House finale also have their own arcade audio.
 
 ### During the drive
 
 - **Arcade HUD.** The speedometer, tachometer, gear display, radar, position numbers, time and elapsed-time artwork use the arcade designs. The Nintendo 64 HUD remains available.
-- **Radio and sound.** Seven distinct arcade radio tracks fill eight station positions. The arcade start, map, race preparation and initials music join the radio selections. The patcher also converts announcer lines, including the San Francisco callout, sound effects, attract cues and the finale’s voices and music.
 - **Roadkill.** Cows and deer return with animated poses, impact effects and debris. Choose the animal type, stages, chance and interval, or turn encounters off.
 - **Vehicle details.** Arcade vehicle models and paint schemes inform the expanded garage. The G-Truck option includes the arcade-derived mudflap emblem. Ordinary traffic trucks keep their stock appearance.
 

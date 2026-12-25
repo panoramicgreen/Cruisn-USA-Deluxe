@@ -10,7 +10,8 @@ Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the
 
 ## What’s in Deluxe
 
-- **Scenery and sound.** Restored arcade details and audio, with a longer view of the forest on the Redwood approach.
+- **Music and sound.** Choose the arcade soundtrack or keep the original N64 music. Deluxe also restores higher-quality voices and sound effects from the arcade machine.
+- **Scenery.** Look for restored roadside details and a longer view of the forest on the Redwood approach.
 - **Weather and lighting.** Day Cycle and fixed skies, night driving, storms and optional vehicle headlights.
 - **Display choices.** Standard, widescreen and ultrawide views, letterboxing and split-screen play. Available resolutions depend on installed memory.
 - **Race options.** Restart Race and Arcade, N64 or Mixed attract modes on both 4 MB and 8 MB systems.
