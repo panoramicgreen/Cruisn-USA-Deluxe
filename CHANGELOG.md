@@ -13,13 +13,13 @@ Start a race, let the attract loop run, or drive all the way to Washington, D.C.
 - **Attract mode.** The Midway and Ultra 64 presentation, animated Cruis’n USA logo, driving demos, four-car showcase and Hot Times boards return. Eight demo routes use scripted camera changes and timed audio cues. Hot Times keeps the N64 pan and zoom. Choose Arcade, N64 or Mixed on either memory profile.
 - **Course select.** Arcade course cards, lettering and menu artwork have been adapted to the N64 layout. **Washington, D.C. is the exception.** We created that course card for Deluxe to match the arcade set, pairing our illustration of the Capitol with a sky from the arcade game.
 - **Transmission select.** Look closely at the manual shifter for the original **XL POWERSHAFT** label.
-- **Starting grid.** The animated flag starter and the arcade **READY, SET, GO** lettering are back.
+- **Starting grid.** The original N64 game already had the animated flag starter. Both versions have seven distinct poses. Deluxe uses the higher-resolution arcade artwork for all seven and keeps the N64 animation timing. The **READY, SET, GO** lettering also comes from the arcade machine.
 
 ### Arcade music and higher-quality sound
 
 **Choose your soundtrack.** In **Music Setup**, select **Arcade** for the arcade recordings or **N64** to keep the original Nintendo 64 music.
 
-- **Music.** Seven distinct arcade tracks fill eight radio positions. Deluxe also restores the arcade music for the start screen, map, race preparation and initials entry.
+- **Music.** Deluxe restores seven arcade radio songs, plus the music for the start screen, map, race preparation and initials entry.
 - **Voices and effects.** The patcher converts higher-quality audio directly from your arcade ZIP. The main sound bank includes 14 arcade voice clips and 54 sound effects. Listen for the San Francisco announcement. The attract sequence and White House finale also have their own arcade audio.
 
 **Why does Music Playlist sound the same on most courses?** It only chooses the starting song. The arcade and Nintendo 64 agree on 13 of the 14 courses. **Redwood Forest** is the exception.
