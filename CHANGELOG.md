@@ -8,6 +8,8 @@ Start a race, let the attract loop run, or drive all the way to Washington, D.C.
 
 ## Back from the arcade
 
+Two of the biggest omissions from the Nintendo 64 release are back. Watch for cows and deer with [**Roadkill**](#during-the-drive) enabled, and take first place to see the [**arcade trophy presenter**](#across-the-finish-line).
+
 ### Before the race
 
 - **Attract mode.** The Midway and Ultra 64 presentation, animated Cruis’n USA logo, driving demos, four-car showcase and Hot Times boards return. Eight demo routes use scripted camera changes and timed audio cues. Hot Times keeps the N64 pan and zoom. Choose Arcade, N64 or Mixed on either memory profile.
@@ -32,6 +34,8 @@ Start a race, let the attract loop run, or drive all the way to Washington, D.C.
 
 For example, choose **Arcade** in Music Setup and **N64** for Music Playlist to hear the arcade recording of *Redline Shuffle* at Redwood. You can still change stations during the race.
 
+**Why does *House Special* play twice?** The original arcade radio had eight stations but seven songs. Stations 3 and 7 both played the same recording of *House Special*. Deluxe keeps that order.
+
 ### During the drive
 
 - **Arcade HUD.** The speedometer, tachometer, gear display, radar, position numbers, time and elapsed-time artwork use the arcade designs. The Nintendo 64 HUD remains available.
@@ -50,7 +54,9 @@ For example, choose **Arcade** in Music Setup and **N64** for Music Playlist to 
 
 ### Across the finish line
 
-The arcade trophy presenter returns with her six-frame animation. Finish the tour for the White House rooftop celebration, complete with the presidential seal, title cards, presidential pickup, animated hot tub, water, cast, camera moves, dialogue, sound effects, music and closing wipe.
+The arcade trophy presenter returns with her six-frame animation. Look for **Trophy Girl** in Extras.
+
+Finish the tour for the White House rooftop celebration, complete with the presidential seal, title cards, presidential pickup, animated hot tub, water, cast, camera moves, dialogue, sound effects, music and closing wipe.
 
 ## Beta and cut content
 
@@ -97,12 +103,13 @@ The FPS counter is a separate option. A higher number alone won’t tell you whe
 
 In an early emulator test, simply removing the cap made the race clock advance **10.43 seconds in a six-second tunnel drive**. We separated the driving updates from the extra frames. Repeating that test, Original and Unlocked both clocked **6.00 seconds** and reached the same point in the tunnel.
 
-That left a second problem. On the San Francisco hills the scenery could move while the car held its previous angle. We started drawing in-between positions for the camera and cars. Then we went through the parts of the game that counted frames to measure time. READY and SET went by too quickly and airborne objects kept spinning between driving updates. We gave rain streaks a half step on extra frames to keep their speed consistent. We also worked through the Chicago plane, the Death Valley train and the traffic on the LA Freeway overpass.
+That left a second problem. On the San Francisco hills the scenery could move while the car held its previous angle. We started drawing in-between positions for the camera and cars. Then we went through the parts of the game that counted frames to measure time. READY and SET went by too quickly and airborne objects kept spinning between driving updates. We tried a half step for rain streaks on extra frames. We also worked through the Chicago plane, the Death Valley train and the traffic on the LA Freeway overpass.
 
 The rotating title car was a useful check. In one early emulator comparison it turned through **245 full steps** on Original and **490 half steps** on Unlocked in roughly the same time. That’s the goal for the rest of the game.
 
 ### Where Unlocked still needs work
 
+- **Known issue with rain.** Rain streaks can look bent with the FPS limiter set to **Unlocked**. If you see it, compare the same storm with **Original** timing. A short clip of each setting on the same stretch of road would help us track it down.
 - **Covered so far** — the ride out of the garage, countdown, racing and attract driving, plus the Midway logo, rotating title car and Hot Times scores. Eligible Redwood Forest and Death Valley optimizations now work with either limiter.
 - **Still to expand** — menus, vehicle selection in the garage, pause, post-race screens, the map, ending and credits don’t all have their own Unlocked timing yet. Extending the race timing straight into the win sequence once made **FIRST PLACE** flash twice as fast, so we kept that sequence on its original timing.
 - **Still to optimize** — frame pacing in busy turns, storms, collisions and split-screen, plus camera changes and transitions between screens. The figures above come from development tests in an emulator. We still need reports from real consoles.

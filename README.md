@@ -10,6 +10,7 @@ Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the
 
 ## What’s in Deluxe
 
+- **Back from the arcade.** Dodge cows and deer with Roadkill enabled, then take first place to see the original arcade trophy presenter.
 - **Music and sound.** Choose the arcade soundtrack or keep the original N64 music. Deluxe also restores higher-quality voices and sound effects from the arcade machine.
 - **Scenery.** Look for restored roadside details and a longer view of the forest on the Redwood approach.
 - **Weather and lighting.** Day Cycle and fixed skies, night driving, storms and optional vehicle headlights.
