@@ -1,0 +1,9 @@
+# Documentation repository. Keep game files, generated builds and local work out.
+*
+!/.gitignore
+!/README.md
+!/TESTING.md
+!/CHANGELOG.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
