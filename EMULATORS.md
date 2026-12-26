@@ -67,13 +67,26 @@ Choose **Mupen64Plus** for Nintendo 64. Set the CPU to **Pure Interpreter**, RSP
 
 ### Rainbow colors under streetlights or the helicopter
 
-If the road flashes pink or green at night, change **Extras → A/V Setup → Renderer → Original** inside Deluxe. Start a new race. You can leave **Object Lighting** and **Headlights** on and keep your existing ROM.
+If the road flashes pink or green, you have two options. [Keep F3DEX3 with the optional script](#keep-f3dex3-in-bizhawk) or choose **Extras → A/V Setup → Renderer → Original** inside Deluxe and start a new race. Both options let you keep **Object Lighting** and **Headlights** on and use your existing ROM.
 
 With **F3DEX3**, we reproduced the colored patches under the streetlights in Golden Gate Park and around the helicopter spotlight on US 101. **Original** cleared them in both tests. The streetlights cast softer pools on the pavement, and the helicopter beam stayed visible and warm white.
 
 On Golden Gate Park, turning off Object Lighting or switching BizHawk’s video plugin to GLideN64 still left the colored patches.
 
-We traced the patches to how the cxd4 RSP plugin handles color data from F3DEX3. The problem affects the light on the pavement even when the headlights look normal. For the public Z10 and Z10a builds, use **Original** in BizHawk. If you want to keep F3DEX3 enabled, [n64emu](#n64emu-001-libretro-core) passed both lighting checks.
+We traced the patches to how the cxd4 RSP plugin handles color data from F3DEX3. Changing the in-game renderer to **Original** is the simplest workaround. To keep the newer renderer in BizHawk, use the optional fix below.
+
+### Keep F3DEX3 in BizHawk
+
+This optional script is for **BizHawk 2.11.1, Mupen64Plus, cxd4 and 8 MB** with the settings above. It works with the existing **Z10 or Z10a** game. It changes four instructions in BizHawk’s in-memory copy of the 8 MB renderer. It leaves your file on disk and the patcher untouched.
+
+1. Open [Deluxe-Lighting.lua](Deluxe-Lighting.lua) and click **Download raw file**. Keep the .lua extension.
+2. Open the game fresh, without a save state. Stop at the **Cruis’n USA Deluxe version notice** after the PanoramicGreen logo. Leave **Press Start to Continue** on screen.
+3. In BizHawk, open **Tools → Lua Console → Script → Open Script** and choose **Deluxe-Lighting.lua**. Look for **Deluxe lighting: Applied.** The script runs once and can finish immediately.
+4. Return to the game, press Start and select **8 MB**. In **Extras → A/V Setup → Renderer**, choose **F3DEX3**. Keep **Object Lighting** and **Headlights** on. Start a new race.
+
+Run the script again each time you reopen the game. If you missed the version notice, close and reopen the ROM. To undo the change, reopen it without running the script or loading a state. If your setup differs, **Original** remains available without the script.
+
+We checked the streetlights in Golden Gate Park and the US 101 helicopter spotlight with F3DEX3 active. Both cast soft light without the pink or green patches. These checks cover single player with Standard resolution, 4:3, Letterbox Off, the default limiter, Fixed Moonlit 1 and Native sky artwork. We haven’t verified other BizHawk versions, split screen or every display mode with this script. [n64emu](#n64emu-001-libretro-core) also passed both checks without a script.
 
 ## n64emu 0.01 (libretro core)
 
@@ -87,7 +100,7 @@ The trailer’s US 101 helicopter shot used this same core with Standard in-game
 
 - **LunaProject64 3.7.3** reached a playable Golden Gate Park race with N64 attract and no timing file. In a separate test with the optional timing file, the first Arcade demo reached the Golden Gate Park grid. We haven’t checked the full Arcade loop in Luna.
 - **Project64** reached Golden Gate Park and the results screen. With the optional enhancement, the Arcade intro reached the grids at Golden Gate Park, Beverly Hills, Grand Canyon and Chicago.
-- **BizHawk 2.11.1** ran Golden Gate Park and US 101 with both in-game renderers. We tested the lighting workaround in single player with 8 MB, Standard, 4:3, Letterbox Off, the default frame limiter, Fixed Moonlit 1 and Native sky resolution.
+- **BizHawk 2.11.1** ran Golden Gate Park and US 101 with both in-game renderers. We checked the Original workaround and the optional F3DEX3 script with the same night settings.
 - **n64emu 0.01** ran both night lighting checks in single player with 8 MB and F3DEX3. Arcade intro timing remains unverified on both BizHawk and n64emu.
 
 These are single-player spot checks. They don’t cover every track, display mode, controller or PC. If something goes wrong, include your exact emulator, plugins, memory setting, attract mode and whether the optional timing file was installed. Please keep ROMs and save states off public issues.
