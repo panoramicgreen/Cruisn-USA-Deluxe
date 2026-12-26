@@ -65,6 +65,14 @@ You can also choose **Attract Mode → N64** to skip the Arcade sequence. This l
 
 Choose **Mupen64Plus** for Nintendo 64. Set the CPU to **Pure Interpreter**, RSP to **cxd4** and video to **Angrylion**. Enable **Bob Deinterlacer** and leave **Disable Expansion Slot** unchecked for 8 MB. Reboot the core after changing settings.
 
+### Rainbow colors under streetlights or the helicopter
+
+If the road flashes pink or green at night, change **Extras → A/V Setup → Renderer → Original** inside Deluxe. Start a new race. You can leave **Object Lighting** and **Headlights** on and keep your existing ROM.
+
+With **F3DEX3**, we reproduced the colored patches under the streetlights in Golden Gate Park and around the helicopter spotlight on US 101. **Original** cleared them in both tests. The streetlights cast softer pools on the pavement, and the helicopter beam stayed visible and warm white.
+
+On Golden Gate Park, turning off Object Lighting or switching BizHawk’s video plugin to GLideN64 still left the colored patches. Changing the in-game renderer is a workaround. We’re still investigating the cause.
+
 ## n64emu 0.01 (libretro core)
 
 Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for 8 MB. Restart the core for the changes to take effect. This test ran the core directly through libretro. We haven’t verified a specific RetroArch frontend version.
@@ -73,6 +81,7 @@ Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for
 
 - **LunaProject64 3.7.3** reached a playable Golden Gate Park race with N64 attract and no timing file. In a separate test with the optional timing file, the first Arcade demo reached the Golden Gate Park grid. We haven’t checked the full Arcade loop in Luna.
 - **Project64** reached Golden Gate Park and the results screen. With the optional enhancement, the Arcade intro reached the grids at Golden Gate Park, Beverly Hills, Grand Canyon and Chicago.
-- **BizHawk and n64emu** both reached the garage and drove on Golden Gate Park. Arcade intro timing hasn’t been verified on these two setups.
+- **BizHawk 2.11.1** ran Golden Gate Park and US 101 with both in-game renderers. We tested the lighting workaround in single player with 8 MB, Standard, 4:3, Letterbox Off, the default frame limiter, Fixed Moonlit 1 and Native sky resolution.
+- **n64emu** reached the garage and drove on Golden Gate Park. Arcade intro timing remains unverified on both BizHawk and n64emu.
 
 These are single-player spot checks. They don’t cover every track, display mode, controller or PC. If something goes wrong, include your exact emulator, plugins, memory setting, attract mode and whether the optional timing file was installed. Please keep ROMs and save states off public issues.
