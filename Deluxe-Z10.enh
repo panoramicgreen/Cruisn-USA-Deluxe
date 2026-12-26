@@ -1,0 +1,20 @@
+[9DA3AD1E-2B9DEB83-C:45]
+Name=Cruis'n USA Deluxe Z10
+
+$Deluxe Arcade attract loading timing
+OnByDefault=1
+Note=Z10 and Z10a. Allow one pending logo draw during the arcade demo load when the graphics tasks are idle.
+D114C6C0 8002
+D114C6C2 F600
+D114C6C4 0000
+D114C6C6 0001
+D110A7A8 0000
+D110A7AA 0002
+D310A7B6 0000
+D114766A FFFF
+D114766E FFFF
+D1147672 FFFF
+D1147660 0000
+D1147662 0000
+81147662 0001
+

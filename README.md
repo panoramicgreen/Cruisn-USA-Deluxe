@@ -8,7 +8,7 @@ Cruis’n USA Deluxe is an unofficial, noncommercial restoration project for the
 
 Z10a fixes a patcher error on some Windows PCs. If you already created a ROM with Z10, you can keep it. The game is identical. Expect bugs and unfinished features. The offline patcher requires your own US Nintendo 64 revision 1.2 dump and arcade 4.5 ZIP.
 
-[Testing guide](TESTING.md) · [Arcade restorations and course progress](CHANGELOG.md) · [Report a bug](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose) · [Releases](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases)
+[Emulator settings](EMULATORS.md) · [Testing guide](TESTING.md) · [Arcade restorations and course progress](CHANGELOG.md) · [Report a bug](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/issues/new/choose) · [Releases](https://github.com/panoramicgreen/Cruisn-USA-Deluxe/releases)
 
 ## What’s in Deluxe
 
