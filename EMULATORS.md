@@ -6,6 +6,27 @@ These are the setups we tested with **v0.9.0 Public Preview Z10 and Z10a**. The 
 
 Start with **8 MB, Standard, 4:3, Letterbox Off** in Deluxe. Use a fresh boot when you change emulator settings. Save states can carry old settings into a new test.
 
+Choose your emulator to jump to its settings.
+
+[LunaProject64](#lunaproject64-373) · [Project64](#project64-3015664) · [BizHawk](#bizhawk-2111) · [n64emu](#n64emu-001-libretro-core)
+
+## LunaProject64 3.7.3
+
+Use this setup if the window title says **Luna’s Project64**. We tested [Luna 3.7.3](https://github.com/Luna-Project64/Luna-Project64/releases/tag/v3.7.3) with its bundled graphics, RSP and audio plugins. Keep your controller plugin. You can open the patched game directly even if the ROM list is empty.
+
+1. With no game running, choose **File → Select profile…**. Note your previous profile so you can restore it for other games.
+2. Set **CPU → Interpreter**, **Memory → Basic** and **Graphics → LLE**. Check **Reduce input delay** and click **Apply**.
+3. Choose **File → Open ROM** and open your patched `.z64`. Wait for the **Cruis’n USA Deluxe** version card and leave it on screen.
+4. Before pressing Start, press **Ctrl+T**. Select **Config: Cruis'n USA** on the left. Set **Memory size** to **8 MB**, check **Delay SI interrupt** and click **OK**.
+5. Press **F12** to end emulation. Open the same `.z64` again from **File → Open ROM**. Start fresh without loading a save state.
+6. In Deluxe, choose **8 MB**, **Standard**, **4:3**, **Letterbox Off** and **Attract Mode → N64**. Press Start to continue, then press Start again at the one-controller notice.
+
+**Stuck on the Nintendo copyright screen?** We reproduced this with **Delay SI interrupt** off. Check step 4 and restart the game. The **Delay DP interrupt** checkbox is a separate setting.
+
+**Seeing “Unknown Title”?** That prompt belongs to RetroAchievements. Dismiss it and leave Deluxe unlinked to the original game's achievement set. We tested with RetroAchievements off.
+
+For the Arcade intro, see the [optional timing fix](#optional-fix-for-the-arcade-intro). The N64 attract setting works without that file and still lets you choose the arcade soundtrack.
+
 ## Project64 3.0.1.5664
 
 If you see **Unknown memory action** or **Fatal Error: Stopping emulation** when you open the game, try these settings before rebuilding your ROM. We reproduced both errors with a verified copy.
@@ -50,6 +71,7 @@ Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for
 
 ## What we checked
 
+- **LunaProject64 3.7.3** reached a playable Golden Gate Park race with N64 attract and no timing file. In a separate test with the optional timing file, the first Arcade demo reached the Golden Gate Park grid. We haven’t checked the full Arcade loop in Luna.
 - **Project64** reached Golden Gate Park and the results screen. With the optional enhancement, the Arcade intro reached the grids at Golden Gate Park, Beverly Hills, Grand Canyon and Chicago.
 - **BizHawk and n64emu** both reached the garage and drove on Golden Gate Park. Arcade intro timing hasn’t been verified on these two setups.
 
