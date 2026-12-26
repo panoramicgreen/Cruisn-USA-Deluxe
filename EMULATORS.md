@@ -71,17 +71,23 @@ If the road flashes pink or green at night, change **Extras → A/V Setup → Re
 
 With **F3DEX3**, we reproduced the colored patches under the streetlights in Golden Gate Park and around the helicopter spotlight on US 101. **Original** cleared them in both tests. The streetlights cast softer pools on the pavement, and the helicopter beam stayed visible and warm white.
 
-On Golden Gate Park, turning off Object Lighting or switching BizHawk’s video plugin to GLideN64 still left the colored patches. Changing the in-game renderer is a workaround. We’re still investigating the cause.
+On Golden Gate Park, turning off Object Lighting or switching BizHawk’s video plugin to GLideN64 still left the colored patches.
+
+We traced the patches to how the cxd4 RSP plugin handles color data from F3DEX3. The problem affects the light on the pavement even when the headlights look normal. For the public Z10 and Z10a builds, use **Original** in BizHawk. If you want to keep F3DEX3 enabled, [n64emu](#n64emu-001-libretro-core) passed both lighting checks.
 
 ## n64emu 0.01 (libretro core)
 
 Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for 8 MB. Restart the core for the changes to take effect. This test ran the core directly through libretro. We haven’t verified a specific RetroArch frontend version.
+
+With **F3DEX3** selected in Deluxe, we saw warm light under the streetlamps in Golden Gate Park and a warm white helicopter spotlight on US 101. Neither showed the pink or green patches seen in BizHawk. We used the public Z10a output with Standard resolution, 4:3, Letterbox Off, the default frame limiter, Fixed Moonlit 1 and Native sky resolution.
+
+The trailer’s US 101 helicopter shot used this same core with Standard in-game resolution, 16:9, Letterbox Off, Starry Night 1, 2× sky artwork and 4× internal rendering. The lighting checks above used the core’s default rendering scale.
 
 ## What we checked
 
 - **LunaProject64 3.7.3** reached a playable Golden Gate Park race with N64 attract and no timing file. In a separate test with the optional timing file, the first Arcade demo reached the Golden Gate Park grid. We haven’t checked the full Arcade loop in Luna.
 - **Project64** reached Golden Gate Park and the results screen. With the optional enhancement, the Arcade intro reached the grids at Golden Gate Park, Beverly Hills, Grand Canyon and Chicago.
 - **BizHawk 2.11.1** ran Golden Gate Park and US 101 with both in-game renderers. We tested the lighting workaround in single player with 8 MB, Standard, 4:3, Letterbox Off, the default frame limiter, Fixed Moonlit 1 and Native sky resolution.
-- **n64emu** reached the garage and drove on Golden Gate Park. Arcade intro timing remains unverified on both BizHawk and n64emu.
+- **n64emu 0.01** ran both night lighting checks in single player with 8 MB and F3DEX3. Arcade intro timing remains unverified on both BizHawk and n64emu.
 
 These are single-player spot checks. They don’t cover every track, display mode, controller or PC. If something goes wrong, include your exact emulator, plugins, memory setting, attract mode and whether the optional timing file was installed. Please keep ROMs and save states off public issues.
