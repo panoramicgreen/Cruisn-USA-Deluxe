@@ -86,7 +86,7 @@ This optional script is for **BizHawk 2.11.1, Mupen64Plus, cxd4 and 8 MB** with 
 
 Run the script again each time you reopen the game. If you missed the version notice, close and reopen the ROM. To undo the change, reopen it without running the script or loading a state. If your setup differs, **Original** remains available without the script.
 
-We checked the streetlights in Golden Gate Park and the US 101 helicopter spotlight with F3DEX3 active. Both cast soft light without the pink or green patches. These checks cover single player with Standard resolution, 4:3, Letterbox Off, the default limiter, Fixed Moonlit 1 and Native sky artwork. We haven’t verified other BizHawk versions, split screen or every display mode with this script. [n64emu](#n64emu-001-libretro-core) also passed both checks without a script.
+We checked the streetlights in Golden Gate Park and the US 101 helicopter spotlight with F3DEX3 active. Both cast soft light without the pink or green patches. These checks cover single player with Standard resolution, 4:3, Letterbox Off, the default limiter, Fixed Moonlit 1 and Native sky artwork. We also tested the start of Golden Gate Park with two players in 16:9 vertical split. Both views showed normal lighting with the same Standard, Moonlit 1 and timing settings. Other BizHawk versions and display combinations remain unverified with the script. [n64emu](#n64emu-001-libretro-core) also passed both checks without a script.
 
 ## n64emu 0.01 (libretro core)
 
@@ -103,4 +103,4 @@ The trailer’s US 101 helicopter shot used this same core with Standard in-game
 - **BizHawk 2.11.1** ran Golden Gate Park and US 101 with both in-game renderers. We checked the Original workaround and the optional F3DEX3 script with the same night settings.
 - **n64emu 0.01** ran both night lighting checks in single player with 8 MB and F3DEX3. Arcade intro timing remains unverified on both BizHawk and n64emu.
 
-These are single-player spot checks. They don’t cover every track, display mode, controller or PC. If something goes wrong, include your exact emulator, plugins, memory setting, attract mode and whether the optional timing file was installed. Please keep ROMs and save states off public issues.
+These are spot checks, mostly in single player. They don’t cover every track, display mode, controller or PC. If something goes wrong, include your exact emulator, plugins, memory setting, attract mode and whether the optional timing file was installed. Please keep ROMs and save states off public issues.
