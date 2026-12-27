@@ -15,9 +15,11 @@ The SHA-256 of the finished Z10 or Z10a game is `1b9395f75aac33cc315c18d11ab51c8
 
 </details>
 
+**Pink or green patches on the road at night?** [See the two BizHawk lighting fixes](#rainbow-colors-under-streetlights-or-the-helicopter). You can keep the same patched file.
+
 Choose your emulator to jump to its settings.
 
-[RetroArch](#retroarch-1222) · [LunaProject64](#lunaproject64-373) · [Project64](#project64-3015664) · [BizHawk](#bizhawk-2111) · [n64emu](#n64emu-001-libretro-core)
+[RetroArch](#retroarch-1222) · [Gopher64](#gopher64-128) · [ares](#ares) · [LunaProject64](#lunaproject64-373) · [Project64](#project64-3015664) · [BizHawk](#bizhawk-2111) · [n64emu](#n64emu-001-libretro-core) · [Trailer capture settings](#trailer-capture-settings)
 
 ## RetroArch 1.22.2
 
@@ -29,7 +31,29 @@ On Windows x64, use **Nintendo - Nintendo 64 (n64emu)**. Updating an installed c
 
 We reached the **Press Start** version card with the public game on Direct3D 11, OpenGL, OpenGL Core and Vulkan. With Direct3D 11 we continued through 8 MB setup and into a Golden Gate Park race using a controller replay. If a new Controller Pak prompts you to create a save, press **Start** to accept. The same ROM stalled on startup with the default Mupen64Plus-Next and ParaLLEl N64 cores in our OpenGL Core tests. We stopped those tests after 115 seconds. Other computers and builds may behave differently.
 
+With Direct3D 11 and n64emu we also drove Golden Gate Park at night using Fixed, Moonlit 1 and Native sky resolution. The streetlights lit the road without pink or green patches.
+
 If RetroArch still closes before the first screen, please tell us your operating system, RetroArch version, exact core name, video driver and whether your original N64 game starts with that core. An excerpt from the end of a [RetroArch log](https://docs.libretro.com/guides/generating-retroarch-logs/) helps. Remove names and personal file paths first.
+
+## Gopher64 1.2.8
+
+For a quick start on Windows x64, we drove through Golden Gate Park with a fresh copy of [Gopher64 1.2.8](https://github.com/gopher64/gopher64/releases/tag/v1.2.8) at its defaults.
+
+1. Open the patched `.z64` in Gopher64. You can also drag it onto the Gopher64 executable in File Explorer.
+2. If you have changed settings before, leave **Disable Expansion Pak** and **Overclock** off. We used 1× rendering, widescreen off and VSync on. Map **Start**, **A**, **Z** and the analog stick for Player 1.
+3. Press **Start** on the Deluxe version screen. Choose **8 MB**, **Standard**, **4:3** and **Letterbox Off**. Press **Start** again to continue. If you want to create a save on a fresh Controller Pak, accept the prompt with **Start**.
+
+We checked a regular launch to the version screen. A separate controller replay drove the car onto the Golden Gate Bridge using **Z** to accelerate. We also checked Golden Gate Park at night with Fixed, Moonlit 1 and Native sky resolution. The streetlights lit the road without pink or green patches. These were single-player checks on Windows. Android and audio sync are untested here.
+
+## ares
+
+The version matters. With the same verified game on Windows x64, [standalone ares v130.1](https://github.com/ares-emulator/ares/releases/tag/v130.1) reached **Press Start**. In v147 and v148 the emulator reported a boot timeout before that screen. Changing the memory size or forcing the interpreter in v148 didn’t resolve it in our tests.
+
+1. Use **Nintendo 64** as the system in ares v130.1. Leave the default video settings in place. Our run used Vulkan with paraLLEl-RDP.
+2. Load the patched `.z64` from a fresh start. Watch for the blue warning screen followed by the Deluxe version card.
+3. If you want a setup we tested in a race, use [Gopher64](#gopher64-128) or [RetroArch with n64emu](#retroarch-1222).
+
+This check covers startup only in standalone ares. BizHawk’s bundled cores have their own settings below.
 
 ## LunaProject64 3.7.3
 
@@ -84,11 +108,14 @@ You can also choose **Attract Mode → N64** to skip the Arcade sequence. This l
 
 ## BizHawk 2.11.1
 
-Choose **Mupen64Plus** for Nintendo 64. Set the CPU to **Pure Interpreter**, RSP to **cxd4** and video to **Angrylion**. Enable **Bob Deinterlacer** and leave **Disable Expansion Slot** unchecked for 8 MB. Reboot the core after changing settings.
+1. With the game closed, choose **Config → Preferred Cores → N64 → Mupen64Plus**.
+2. Under **Config → Core Settings → For Consoles → Mupen64Plus**, check **Use Expansion Slot** for 8 MB. If you change it, return to this submenu.
+3. Open **Video Plugins**. In **Global**, set **Core Type** to **Pure Interpreter**, **Rsp Plugin** to **cxd4 LLE** and **Active Video Plugin** to **Angrylion**. On the **Angrylion** tab set **Use Bob Deinterlacer** to **True** and save.
+4. Choose **File → Open ROM** and open the patched `.z64` without loading a state. If you want the optional F3DEX3 fix below, stop at the Deluxe version notice before pressing Start.
 
 ### Rainbow colors under streetlights or the helicopter
 
-If the road flashes pink or green, you have two options. [Keep F3DEX3 with the optional script](#keep-f3dex3-in-bizhawk) or choose **Extras → A/V Setup → Renderer → Original** inside Deluxe and start a new race. Both options let you keep **Object Lighting** and **Headlights** on and use your existing ROM.
+If the road flashes pink or green, you have two options. [Keep F3DEX3 with the optional script](#keep-f3dex3-in-bizhawk) or press **B** at the course map. Choose **Extras → A/V Setup → Renderer → Original** inside Deluxe and press **B** to save. Return to the map and start a new race. Both options let you keep **Object Lighting** and **Headlights** on and use your existing ROM.
 
 With **F3DEX3**, we reproduced the colored patches under the streetlights in Golden Gate Park and around the helicopter spotlight on US 101. **Original** cleared them in both tests. The streetlights cast softer pools on the pavement, and the helicopter beam stayed visible and warm white.
 
@@ -102,7 +129,7 @@ This optional script is for **BizHawk 2.11.1, Mupen64Plus, cxd4 and 8 MB** with 
 
 1. Open [Deluxe-Lighting.lua](Deluxe-Lighting.lua) and click **Download raw file**. Keep the .lua extension.
 2. Open the game fresh, without a save state. Stop at the **Cruis’n USA Deluxe version notice** after the PanoramicGreen logo. Leave **Press Start to Continue** on screen.
-3. In BizHawk, open **Tools → Lua Console → Script → Open Script** and choose **Deluxe-Lighting.lua**. Look for **Deluxe lighting: Applied.** The script runs once and can finish immediately.
+3. In BizHawk, open **Tools → Lua Console → Script → Open Script** and choose **Deluxe-Lighting.lua**. Look for **Deluxe lighting: Applied.** The script runs once. Seeing zero active scripts after the confirmation is normal.
 4. Return to the game, press Start and select **8 MB**. In **Extras → A/V Setup → Renderer**, choose **F3DEX3**. Keep **Object Lighting** and **Headlights** on. Start a new race.
 
 Run the script again each time you reopen the game. If you missed the version notice, close and reopen the ROM. To undo the change, reopen it without running the script or loading a state. If your setup differs, **Original** remains available without the script.
@@ -115,7 +142,20 @@ Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for
 
 With **F3DEX3** selected in Deluxe, we saw warm light under the streetlamps in Golden Gate Park and a warm white helicopter spotlight on US 101. Neither showed the pink or green patches seen in BizHawk. We used the public Z10a output with Standard resolution, 4:3, Letterbox Off, the default frame limiter, Fixed Moonlit 1 and Native sky resolution.
 
-The trailer’s US 101 helicopter shot used this same core with Standard in-game resolution, 16:9, Letterbox Off, Starry Night 1, 2× sky artwork and 4× internal rendering. The lighting checks above used the core’s default rendering scale.
+The lighting tests used the core’s default rendering scale.
+
+## Trailer capture settings
+
+We used a custom build of **n64emu** to record the Z10 trailer. You can play Z10 or Z10a with the [downloadable RetroArch core](#retroarch-1222). Start with its default rendering scale, Cycle timing On and the Expansion Pak enabled.
+
+For the trailer we selected **Standard** in Deluxe and rendered at **4× internal resolution** in the emulator. That setting sharpens the picture. The San Francisco clip also used a separate speed increase.
+
+| Trailer shot | Settings in Deluxe | Capture settings in n64emu |
+| --- | --- | --- |
+| San Francisco at 60 FPS (00:11) | Standard, 16:9, Letterbox Off, Noon, frame limiter **Unlocked** | 4× internal rendering, 4× emulated CPU speed and fast graphics emulation with component timing off |
+| US 101 helicopter | Standard, 16:9, Letterbox Off, Starry Night 1, 2× sky artwork | 4× internal rendering |
+
+The 60 FPS clip shows what the game can do with emulator overclocking. Choosing Unlocked alone won’t guarantee 60 FPS. The downloadable core may offer different options, and performance on an actual Nintendo 64 varies.
 
 ## What we checked
 
