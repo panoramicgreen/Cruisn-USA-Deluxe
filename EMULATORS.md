@@ -6,16 +6,37 @@ These are the setups we tested with **v0.9.0 Public Preview Z10 and Z10a**. The 
 
 Start with **8 MB, Standard, 4:3, Letterbox Off** in Deluxe. Use a fresh boot when you change emulator settings. Save states can carry old settings into a new test.
 
+**The patcher printed `playable_rom: false`. Did it fail?** That line describes temporary resources for the ending. If the patcher finished with **ROM created successfully**, the final file passed a separate check. Open the resulting `.z64` directly. The expected size is 67,108,864 bytes (65,536 KB in Windows). Size alone cannot confirm a match.
+
+<details>
+<summary>Check a copy you moved to another device</summary>
+
+The SHA-256 of the finished Z10 or Z10a game is `1b9395f75aac33cc315c18d11ab51c878558407787cbd78656ea9d62cbbe1447`. Compare this with the output file, not the source ROMs or patcher ZIP. Please share only the result, never the game file.
+
+</details>
+
 Choose your emulator to jump to its settings.
 
-[LunaProject64](#lunaproject64-373) · [Project64](#project64-3015664) · [BizHawk](#bizhawk-2111) · [n64emu](#n64emu-001-libretro-core)
+[RetroArch](#retroarch-1222) · [LunaProject64](#lunaproject64-373) · [Project64](#project64-3015664) · [BizHawk](#bizhawk-2111) · [n64emu](#n64emu-001-libretro-core)
+
+## RetroArch 1.22.2
+
+On Windows x64, use **Nintendo - Nintendo 64 (n64emu)**. Updating an installed core doesn't switch a game to a different core.
+
+1. In **Online Updater**, select **Update Core Info Files**. Then open **Core Downloader** and choose **Nintendo - Nintendo 64 (n64emu)**. If the downloader is missing, see [Libretro's core installation guide](https://docs.libretro.com/guides/download-cores/).
+2. Choose **Load Core** and select **n64emu**. Choose **Load Content** and open the patched `.z64` directly. If prompted, choose **n64emu** again. Skip any old playlist entry or saved state for this test.
+3. The tested core defaults were **Cycle timing → On** and **Disable Expansion Pak → Disabled**. Leave them there for 8 MB. If the game already opens on a different video driver, keep it.
+
+We reached the **Press Start** version card with the public game on Direct3D 11, OpenGL, OpenGL Core and Vulkan. With Direct3D 11 we continued through 8 MB setup and into a Golden Gate Park race using a controller replay. If a new Controller Pak prompts you to create a save, press **Start** to accept. The same ROM stalled on startup with the default Mupen64Plus-Next and ParaLLEl N64 cores in our OpenGL Core tests. We stopped those tests after 115 seconds. Other computers and builds may behave differently.
+
+If RetroArch still closes before the first screen, please tell us your operating system, RetroArch version, exact core name, video driver and whether your original N64 game starts with that core. An excerpt from the end of a [RetroArch log](https://docs.libretro.com/guides/generating-retroarch-logs/) helps. Remove names and personal file paths first.
 
 ## LunaProject64 3.7.3
 
 Use this setup if the window title says **Luna’s Project64**. We tested [Luna 3.7.3](https://github.com/Luna-Project64/Luna-Project64/releases/tag/v3.7.3) with its bundled graphics, RSP and audio plugins. Keep your controller plugin. You can open the patched game directly even if the ROM list is empty.
 
 1. With no game running, choose **File → Select profile…**. Note your previous profile so you can restore it for other games.
-2. Set **CPU → Interpreter**, **Memory → Basic** and **Graphics → LLE**. Check **Reduce input delay** and click **Apply**.
+2. Use the individual buttons for **CPU → Interpreter**, **Memory → Basic** and **Graphics → LLE**. If the profile name changes to **Custom**, leave it there. Choosing another preset resets the individual choices. Check **Reduce input delay** and click **Apply** once. **Basic** controls how Luna handles memory. Set the amount of memory in step 4.
 3. Choose **File → Open ROM** and open your patched `.z64`. Wait for the **Cruis’n USA Deluxe** version card and leave it on screen.
 4. Before pressing Start, press **Ctrl+T**. Select **Config: Cruis'n USA** on the left. Set **Memory size** to **8 MB**, check **Delay SI interrupt** and click **OK**.
 5. Press **F12** to end emulation. Open the same `.z64` again from **File → Open ROM**. Start fresh without loading a save state.
@@ -90,7 +111,7 @@ We checked the streetlights in Golden Gate Park and the US 101 helicopter spotli
 
 ## n64emu 0.01 (libretro core)
 
-Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for 8 MB. Restart the core for the changes to take effect. This test ran the core directly through libretro. We haven’t verified a specific RetroArch frontend version.
+Set **Cycle timing** to **On** and **Disable Expansion Pak** to **Disabled** for 8 MB. Restart the core for the changes to take effect. The night lighting tests below ran the core directly through libretro. See the separate [RetroArch test](#retroarch-1222) above for the Windows frontend.
 
 With **F3DEX3** selected in Deluxe, we saw warm light under the streetlamps in Golden Gate Park and a warm white helicopter spotlight on US 101. Neither showed the pink or green patches seen in BizHawk. We used the public Z10a output with Standard resolution, 4:3, Letterbox Off, the default frame limiter, Fixed Moonlit 1 and Native sky resolution.
 
